@@ -18,9 +18,10 @@ habilitar tradução, selecionar idiomas e permitir o microfone. Em Configuraç�
 é o padrão multilíngue. O Vosk instalado aceita apenas português. A escolha
 vale para este navegador. Ao mudar de modelo, aguarde o aviso para falar.
 A troca interrompe a transcrição em curso. O áudio é processado localmente
-para o reconhecimento. O teste de amostra não abre o microfone. A tradução por frases usa Translator
-ou um endpoint LibreTranslate HTTPS com CORS salvo pelo usuário, que recebe o texto.
-Os modelos de fala e bibliotecas ficam em voice/ e são copiados para dist/voice/. Use fones.
+para o reconhecimento. A tradução usa o Scoop LibreTranslate público por padrão.
+O navegador envia texto e idiomas a https://drjahanzeb-libretranslate.hf.space/translate.
+Se falhar, tenta o Translator do navegador. Para usar apenas Translator neste
+dispositivo, limpe a URL em Configurações e salve. Evite conversas sensíveis.Os modelos de fala e bibliotecas ficam em voice/ e são copiados para dist/voice/. Use fones.
 
 O servidor escuta em 127.0.0.1 por padrão. Para acesso externo use proxy HTTPS
 com suporte a WebSocket, controle de acesso e proteção contra abuso. Quem tiver
