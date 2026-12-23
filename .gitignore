@@ -1,0 +1,15 @@
+dist/
+site.tar.gz
+
+linguo.sqlite*
+
+node_modules/
+.npm-local/
+.voice/
+.call-test/
+.openai/
+.vercel/
+.env*
+.DS_Store
+drizzle/
+public-build/

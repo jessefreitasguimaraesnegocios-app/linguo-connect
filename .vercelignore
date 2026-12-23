@@ -1,0 +1,10 @@
+.voice
+.call-test
+.openai
+.npm-local
+node_modules
+.env*
+linguo.sqlite*
+dist
+drizzle
+public-build

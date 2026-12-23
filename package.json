@@ -1,0 +1,19 @@
+{
+  "name": "linguo-connect",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs",
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node scripts/test.mjs"
+  },
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
